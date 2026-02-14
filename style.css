@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    background-color: gray;
+    color: black;
+}
+
+header {
+    background: navy;
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h1 {
+    margin-top: 0;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+h3 {
+    margin-top: 0;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+#intro {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+article {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.restaurant-image {
+    margin: 15px 0;
+}
+
+.dish-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.dish-card {
+  flex: 1 1 250px;
+  max-width: 300px;
+}
+
+
+.dish-card img {
+    height: 140px;
+    object-fit: cover;
+    margin-bottom: 8px;
+}
+
+aside {
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    height: fit-content;
+}
+
+footer {
+    background: gold;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
