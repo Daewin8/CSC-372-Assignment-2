@@ -57,14 +57,14 @@ article {
 }
 
 .dish-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 .dish-card {
-  flex: 1 1 250px;
-  max-width: 300px;
+    flex: 1 1 250px;
+    max-width: 300px;
 }
 
 
@@ -87,4 +87,38 @@ footer {
     text-align: center;
     padding: 20px;
     margin-top: 20px;
+}
+
+/* Highlight selected favorite */
+.dish-card.selected {
+    border: 3px solid gold;
+    background-color: #fff8dc;
+}
+
+/* Favorite button style */
+.favorite-btn {
+    margin-top: 8px;
+    padding: 6px 10px;
+    border: none;
+    background-color: navy;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.favorite-btn:hover {
+    opacity: 0.85;
+}
+
+/* Favorites summary section */
+#favorites-summary {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+#favorites-summary ul {
+    list-style-type: none;
+    padding: 0;
 }
